@@ -1,1 +1,26 @@
-Welcome to the WiwiSamsul.github.io wiki!
+
+Bio
+
+ 
+
+Professional photo
+
+Contact information:
+PO Box 90291
+Durham, NC 27708
+Phone: 919-724-0031
+Office: Hudson Hall 04D
+Email: wiwi.samsul@duke.edu
+
+ 
+
+My current research includes applications of genetic algorithm in solving multi layered Jaumann wave absorbers and analyze non-flat wave absorber through full wave simulations in CST and HFSS.
+
+ 
+
+ 
+
+Education
+Ph.D in Electrical and Computer Engineering, Duke University (2013-2017)
+M.S. in Electrical and Computer Engineering, Duke University (2011-2012)
+B.E. in Electrical Engineering, Pelita Harapan University (2006-2010)
